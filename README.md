@@ -306,10 +306,9 @@ try {
 |  9  | Polymorphism   |   10    |
 | 10  | Seleksi        |    5    |
 | 11  | Perulangan     |    5    |
-| 12  | IO Sederhana   |   10    |
+| 12  | IO Sederhana  &  IO Stream/File |   10    |
 | 13  | Array          |   15    |
 | 14  | Error Handling |   15    |
-| 15  | IO StreamFile  |         |
 |     | **TOTAL**      | **100** |
 
 ---
