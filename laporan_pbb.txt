@@ -1,0 +1,4 @@
+=== LAPORAN DATA WAJIB PAJAK DAN PBB ===
+NIK: 123, Nama: Hayyan, NPWP: 123
+   PBB Terutang: Rp 0
+---
